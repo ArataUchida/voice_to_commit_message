@@ -1,0 +1,2 @@
+# voice_to_commit_message
+音声からCommitMessageを生成するためのアプリケーション
